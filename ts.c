@@ -1,8 +1,15 @@
 #include <stdio.h>
+#include <string.h>
+
+
  int main(){
 
-printf("Hello world!...");
+ char dumbi[30]= {"Iam Jahsan"};
 
- return 0
+   printf("Hello world!...");
+
+   printf("%s\n", dumbi);
+
+ return 0;
 
  }
